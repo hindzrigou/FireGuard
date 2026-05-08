@@ -8,11 +8,18 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
+    "axios": "^1.4.0",
+    "leaflet": "^1.9.4",
+    "leaflet.heat": "^0.2.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "three": "^0.150.0",
+    "react-is": "^19.2.6",
+    "react-leaflet": "^5.0.0",
+    "recharts": "^3.8.1",
     "socket.io-client": "^4.5.4",
-    "axios": "^1.4.0"
+    "three": "^0.150.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^3.1.0",

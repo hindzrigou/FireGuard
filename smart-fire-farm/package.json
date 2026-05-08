@@ -11,13 +11,17 @@
     "install-all": "npm install && cd frontend && npm install"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "mqtt": "^5.0.0",
-    "cors": "^2.8.5",
+    "bcrypt": "^6.0.0",
     "body-parser": "^1.20.2",
+    "concurrently": "^7.0.0",
+    "cors": "^2.8.5",
     "dotenv": "^16.0.3",
-    "socket.io": "^4.5.4",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.3",
+    "mqtt": "^5.0.0",
+    "nodemailer": "^8.0.7",
     "nodemon": "^2.0.20",
-    "concurrently": "^7.0.0"
+    "socket.io": "^4.5.4",
+    "sqlite3": "^6.0.1"
   }
 }
